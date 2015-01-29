@@ -3,5 +3,5 @@
 C'est ici que toute la doc du projet se fera.
 
 ###Navigation
-- [Ecrant Titre](Ecran-titre)
+- [Ecran Titre](Ecran-titre)
 
